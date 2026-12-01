@@ -49,9 +49,9 @@ video { display: block; width: 100%; max-width: 100%; aspect-ratio: 16 / 9; bord
 <body>
 <div class="wrap">
   <header style="display:flex;flex-direction:column;gap:10px">
-    <span class="eyebrow">Flow · Android preview · November 2026</span>
+    <span class="eyebrow">Flow · Preview v0.1.0 · December 2026</span>
     <h1>Flow Walkthrough</h1>
-    <p class="muted">A two-minute tour of every step in the test guide. Turn the sound on, and use the chapters to jump to a step.</p>
+    <p class="muted">A two-minute tour of all 20 steps in the updated test guide, including everything new in v0.1. Turn the sound on, and use the chapters to jump to a step.</p>
   </header>
 
   <video id="video" controls playsinline preload="metadata" poster="poster.jpg">
@@ -61,7 +61,7 @@ video { display: block; width: 100%; max-width: 100%; aspect-ratio: 16 / 9; bord
 
   <div class="links">
     <a class="btn primary" href="../index.html">Open the test guide</a>
-    <a class="btn" href="https://expo.dev/artifacts/eas/agFZYyrOjYm-lWQIN6hpItglT_gIj7MskUJIc42OEMk.apk" rel="noopener">Download the Android app</a>
+    <a class="btn" href="https://expo.dev/artifacts/eas/XfmnjLJIP9LP2j6Bpro-FeFUmbrpMkIJN6O7wAynSvo.apk" rel="noopener">Download the Android app</a>
   </div>
 
   <section style="display:flex;flex-direction:column;gap:12px" aria-labelledby="chapters-h">
@@ -72,9 +72,9 @@ video { display: block; width: 100%; max-width: 100%; aspect-ratio: 16 / 9; bord
 <script>
 (function () {
   const parts = [
-    ["Part A · First look", [["0:04", "1. The welcome tour"], ["0:11", "2. Demo data"], ["0:17", "2. Insights"], ["0:22", "3. Tick a task"], ["0:28", "3. Quick add"], ["0:33", "3. Edit a task"], ["0:38", "4. Projects"], ["0:44", "5. A focus session"], ["0:50", "6. Log water"]]],
-    ["Part B · Account and sync", [["0:55", "7. Create an account"], ["1:01", "8. Confirm your email"], ["1:07", "9. Synced to your account"], ["1:12", "10. Changes sync on their own"], ["1:17", "11. Works offline"], ["1:23", "12. Sign out and back in"]]],
-    ["Part C · Settings and extras", [["1:29", "13. Biometric lock"], ["1:34", "14. Export your data"], ["1:39", "15. Change your name"], ["1:44", "16. Reminders and the tour"]]],
+    ["Part A · Planning your day", [["0:04", "1. Quick setup"], ["0:10", "2. The new Today screen"], ["0:16", "3. Capture with +"], ["0:22", "4. Tick, swipe, undo, drag"], ["0:28", "5. Edit a task"], ["0:34", "6. Projects and next steps"], ["0:40", "7. Timeline and Matrix"], ["0:46", "8. Water and energy"], ["0:51", "9. A focus session"], ["0:57", "10. Morning and evening rituals"]]],
+    ["Part B · Account and sync", [["1:03", "11–12. Sign in with Google"], ["1:09", "13. Changes sync on their own"], ["1:14", "13. Works offline"], ["1:20", "14. Sign out and back in"]]],
+    ["Part C · Widget, calendar and settings", [["1:26", "15. Dark mode"], ["1:31", "16. Home-screen widget"], ["1:37", "17. Your calendar"], ["1:42", "18. Insights"], ["1:48", "19. Export your data"], ["1:53", "20. App lock"]]],
   ];
   const secs = (s) => { const [m, x] = s.split(":").map(Number); return m * 60 + x; };
   const video = document.getElementById("video"), box = document.getElementById("parts"), buttons = [];

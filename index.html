@@ -116,16 +116,16 @@ textarea { width: 100%; min-height: 64px; border-radius: 12px; border: 1.5px sol
   <header>
     <div class="mark">
       <span class="drop" aria-hidden="true"><svg viewBox="0 0 16 20"><path d="M8 0C8 0 0 9 0 13.5A8 8 0 0 0 16 13.5C16 9 8 0 8 0Z" fill="#FAF6F0"/></svg></span>
-      <span class="eyebrow">Flow · Preview build · November 2026</span>
+      <span class="eyebrow">Flow · Preview v0.1.0 · December 2026</span>
     </div>
     <h1>Flow Test Guide</h1>
-    <p class="muted">Install the preview, then go through the 16 steps below. Each step says what to tap and what you should see. Tick <strong>Matches</strong> or <strong>Doesn’t match</strong> as you go, then copy the summary at the end and send it back.</p>
-    <div class="controls"><a class="btn ghost" href="demo/index.html">▶ Watch the 2-minute walkthrough</a></div>
+    <p class="muted">Install the preview, then go through the 20 steps below. This build includes everything from the latest feedback round. Each step says what to tap and what you should see. Tick <strong>Matches</strong> or <strong>Doesn’t match</strong> as you go, then copy the summary at the end and send it back.</p>
+    <div class="controls"><a class="btn ghost" href="demo/index.html">▶ Watch the walkthrough</a></div>
   </header>
 
   <div class="progress" role="status" aria-live="polite">
     <div class="bar" aria-hidden="true"><span id="bar"></span></div>
-    <span class="count" id="count">0 of 16 checked</span>
+    <span class="count" id="count">0 of 20 checked</span>
   </div>
 
   <section class="part" aria-labelledby="install-h">
@@ -138,18 +138,18 @@ textarea { width: 100%; min-height: 64px; border-radius: 12px; border: 1.5px sol
         <span class="status ready">Ready</span>
         <h3>Android</h3>
         <ol>
-          <li>Open the link below on the Android phone. The app file (about 117 MB) starts downloading. No Expo account is needed.</li>
+          <li>Open the link below on the Android phone. The app file (about 120 MB) starts downloading. No Expo account is needed.</li>
           <li>When the download finishes, open the file.</li>
           <li>If asked, allow your browser to install apps, then tap <strong>Install</strong>.</li>
-          <li>If an older Flow test app is installed, uninstall it first.</li>
+          <li>Already have the older Flow test app? Install this one over it; your data stays.</li>
         </ol>
-        <a class="btn primary" href="https://expo.dev/artifacts/eas/agFZYyrOjYm-lWQIN6hpItglT_gIj7MskUJIc42OEMk.apk" rel="noopener">Download the Android app</a>
-        <code>expo.dev/artifacts/eas/agFZYyrOjYm-lWQIN6hpItglT_gIj7MskUJIc42OEMk.apk</code>
+        <a class="btn primary" href="https://expo.dev/artifacts/eas/XfmnjLJIP9LP2j6Bpro-FeFUmbrpMkIJN6O7wAynSvo.apk" rel="noopener">Download the Android app</a>
+        <code>expo.dev/artifacts/eas/XfmnjLJIP9LP2j6Bpro-FeFUmbrpMkIJN6O7wAynSvo.apk</code>
       </div>
       <div class="platform ios">
         <span class="status pending">Coming next</span>
         <h3>iPhone</h3>
-        <p>There’s no iPhone link yet. Apple only allows test apps to be installed through its own channels, which need an Apple Developer account. That account is being set up now.</p>
+        <p>There’s no iPhone link yet. Apple only allows test apps to be installed through its own channels, which need an Apple Developer account. That account is the next step on our side.</p>
         <p class="muted">Once it’s ready, you’ll receive a <strong>TestFlight</strong> invite: install Apple’s free TestFlight app, tap the invite, and install Flow from there. The steps below will be the same on iPhone.</p>
       </div>
     </div>
@@ -157,44 +157,48 @@ textarea { width: 100%; min-height: 64px; border-radius: 12px; border: 1.5px sol
 
   <section class="part" aria-labelledby="a-h">
     <div class="part-head">
-      <span class="eyebrow">Part A · About 6 minutes · No account needed</span>
-      <h2 id="a-h">First look as a guest</h2>
+      <span class="eyebrow">Part A · About 12 minutes · No account needed</span>
+      <h2 id="a-h">Planning your day</h2>
     </div>
     <ol class="steps" data-part="A">
-      <li class="step" data-step="1"><span class="num">1</span><div class="body"><h3>The welcome tour</h3><dl class="kv"><dt>Do</dt><dd>Open Flow for the first time.</dd><dt>Expect</dt><dd>A 7-step tour appears at the bottom. Each step switches to the screen it describes (Today, Projects, Focus, Insights). <strong>Back</strong>, <strong>Next</strong> and <strong>Skip</strong> work. On the last step, tap <strong>Load demo</strong>.</dd></dl></div></li>
-      <li class="step" data-step="2"><span class="num">2</span><div class="body"><h3>Demo data fills the app</h3><dl class="kv"><dt>Do</dt><dd>After the tour, look at Today, then Projects, then Insights.</dd><dt>Expect</dt><dd><ul><li>Today: about 6 tasks grouped under Work, Personal and Family, with a day streak and XP at the top.</li><li>Projects: 4 projects. “Website Refresh” shows a red <strong>Overdue</strong> label.</li><li>Insights: a filled activity heatmap and a named work-style archetype.</li></ul></dd></dl></div></li>
-      <li class="step" data-step="3"><span class="num">3</span><div class="body"><h3>Complete, add and edit tasks</h3><dl class="kv"><dt>Do</dt><dd>Tap a task’s circle. Then tap <strong>Add a task to today</strong>, type a title, pick a priority and tap <strong>Add task</strong>. Then long-press any task.</dd><dt>Expect</dt><dd>The ticked task moves to the bottom of its group and the counts at the top update. The new task appears on Today. Long-press opens the editor, where you can change or delete the task.</dd></dl></div></li>
-      <li class="step" data-step="4"><span class="num">4</span><div class="body"><h3>Projects</h3><dl class="kv"><dt>Do</dt><dd>On Projects, tap <strong>+</strong> and create a project. Then tap any project card.</dd><dt>Expect</dt><dd>The new project appears in the list. Tapping a card opens its editor, with <strong>Archive</strong> and <strong>Delete</strong> at the bottom.</dd></dl></div></li>
-      <li class="step" data-step="5"><span class="num">5</span><div class="body"><h3>A focus session</h3><dl class="kv"><dt>Do</dt><dd>On Focus, press play. Switch to another app for about a minute, then come back. Tap the skip button to end the session.</dd><dt>Expect</dt><dd>The ring fills while running and the time is still correct after you return. After skipping, the screen says “Session complete”, and the session shows up in Insights → Weekly rhythm.</dd></dl></div></li>
-      <li class="step" data-step="6"><span class="num">6</span><div class="body"><h3>Log water</h3><dl class="kv"><dt>Do</dt><dd>On Today, tap <strong>Log</strong> on the Hydration card.</dd><dt>Expect</dt><dd>The glass count goes up by one, and Insights → Health Garden shows the same number.</dd></dl></div></li>
+      <li class="step" data-step="1"><span class="num">1</span><div class="body"><h3>The 3-step setup</h3><dl class="kv"><dt>Do</dt><dd>Open Flow for the first time. Pick when you think best, type one task the way you’d say it (try <em>Ship notes tomorrow 10am !1 45m</em>), then tap <strong>Open my day</strong>. Or tap <strong>Load demo data instead</strong>.</dd><dt>Expect</dt><dd>Three short screens with dots at the top, no slideshow. The task you typed lands on the right day with its time, priority and estimate. You arrive on Today.</dd></dl></div></li>
+      <li class="step" data-step="2"><span class="num">2</span><div class="body"><h3>Demo data and the Today screen</h3><dl class="kv"><dt>Do</dt><dd>If you didn’t load it in step 1: avatar (top right) → Settings → <strong>Load demo data</strong>. Then look at Today from top to bottom.</dd><dt>Expect</dt><dd><ul><li>A strip with water, energy and your streak.</li><li>An <strong>Up next</strong> card with <strong>Start focus</strong>.</li><li>A banner if tasks rolled over from earlier days, and a capacity line (“Your plan fits today” or “Overcommitted by…”).</li><li>A <strong>List · Timeline · Matrix</strong> switcher above your tasks.</li></ul></dd></dl></div></li>
+      <li class="step" data-step="3"><span class="num">3</span><div class="body"><h3>Quick capture</h3><dl class="kv"><dt>Do</dt><dd>Tap the round <strong>+</strong> button at the bottom right. Type <em>Review PR tomorrow 9am #work !1 30m</em> and press Enter. Then try <strong>Brain dump many</strong> with a few lines.</dd><dt>Expect</dt><dd>Chips under the box show what was understood (Tomorrow 9am, Work, Do Now, 30m). Each Enter adds a task and keeps the box open. Brain dump turns your lines into a list of tasks you can untick before adding.</dd></dl></div></li>
+      <li class="step" data-step="4"><span class="num">4</span><div class="body"><h3>Tap, swipe and drag tasks</h3><dl class="kv"><dt>Do</dt><dd>On Today: tap a task’s circle, tap the task itself, swipe a task right, swipe another left, and hold the <strong>≡</strong> handle on a task and drag it.</dd><dt>Expect</dt><dd>Circle: completes it. Tap: opens the task. Swipe right: <strong>Done</strong> and <strong>Focus</strong>. Swipe left: <strong>Tomorrow</strong> (with an Undo message at the bottom) and <strong>Date</strong>. Dragging reorders the list, and the order stays.</dd></dl></div></li>
+      <li class="step" data-step="5"><span class="num">5</span><div class="body"><h3>The task editor</h3><dl class="kv"><dt>Do</dt><dd>Open any task. Pick <strong>Pick a date</strong> and a time with the pickers, choose an estimate, add two checklist steps and a link, set <strong>Repeat</strong> to Every weekday, and save.</dd><dt>Expect</dt><dd>Native date and time pickers (no typing). The <strong>Save changes</strong> button sits above the phone’s navigation bar on every screen size. Empty titles or bad links show a red message under the field instead of a pop-up.</dd></dl></div></li>
+      <li class="step" data-step="6"><span class="num">6</span><div class="body"><h3>Projects</h3><dl class="kv"><dt>Do</dt><dd>On Projects, tap <strong>+</strong>, name a project, pick <strong>Pick a date</strong> for the due date, tap <strong>Create project</strong>, then choose <strong>Add the first task</strong>.</dd><dt>Expect</dt><dd>A sheet asks what next (add a task, open the project, done). The task you add appears in the project and on Today. Tapping a project card opens its page with progress, milestones and a box to add tasks inline.</dd></dl></div></li>
+      <li class="step" data-step="7"><span class="num">7</span><div class="body"><h3>List, Timeline and Matrix</h3><dl class="kv"><dt>Do</dt><dd>On Today, switch to <strong>Timeline</strong>, then <strong>Matrix</strong>. In Matrix, swipe between the four tabs and tap ⇄ on a task to move it.</dd><dt>Expect</dt><dd>Timeline lists timed tasks in order with free gaps and a red “now” line. Matrix shows Do Now · Schedule · Delegate · Eliminate as swipeable tabs; moving a task shows “Moved to …” with Undo.</dd></dl></div></li>
+      <li class="step" data-step="8"><span class="num">8</span><div class="body"><h3>Water and energy</h3><dl class="kv"><dt>Do</dt><dd>On Today, tap the water pill twice, then hold it. Tap <strong>Energy?</strong> and pick a level.</dd><dt>Expect</dt><dd>Each tap logs a glass (drops fill, a message with Undo appears); holding removes one. The energy pill shows your choice. The daily water goal can be changed in Settings.</dd></dl></div></li>
+      <li class="step" data-step="9"><span class="num">9</span><div class="body"><h3>A focus session</h3><dl class="kv"><dt>Do</dt><dd>Tap <strong>Start focus</strong> on Up next (or open Focus and tap the task card to pick one). Choose <strong>Custom</strong> and set 2 minutes, then start. Pull down the notification shade. Back in Flow, press and hold <strong>Hold to end</strong>.</dd><dt>Expect</dt><dd>The task shows at the top and the controls are labelled. While running, a quiet notification shows the task and end time. A short tap on the stop button says “Hold for 2 seconds”; holding ends the session. Afterwards a break is suggested.</dd></dl></div></li>
+      <li class="step" data-step="10"><span class="num">10</span><div class="body"><h3>Morning briefing or evening shutdown</h3><dl class="kv"><dt>Do</dt><dd>Look for the card near the top of Today: <strong>Start your day</strong> (before noon) or <strong>Shut down for the day</strong> (from an hour before your workday ends, 5 pm by default). Open it and finish it.</dd><dt>Expect</dt><dd>Briefing: energy, up to three tasks to protect, a reality check, and an optional AI plan. Shutdown: what you shipped, a clean rollover for unfinished tasks, and tomorrow’s anchor task. The card disappears once done for the day.</dd></dl></div></li>
     </ol>
   </section>
 
   <section class="part" aria-labelledby="b-h">
     <div class="part-head">
-      <span class="eyebrow">Part B · About 8 minutes · Uses your email</span>
+      <span class="eyebrow">Part B · About 6 minutes · Uses your Google account or email</span>
       <h2 id="b-h">Account and sync</h2>
     </div>
     <ol class="steps" data-part="B">
-      <li class="step" data-step="7"><span class="num">7</span><div class="body"><h3>Create an account</h3><dl class="kv"><dt>Do</dt><dd>Tap your avatar (top right on Today) → Settings → <strong>Create an account</strong>. Enter your name, an email you can open on this phone, and a password of at least 8 characters.</dd><dt>Expect</dt><dd>A message asks you to check your email.</dd></dl></div></li>
-      <li class="step" data-step="8"><span class="num">8</span><div class="body"><h3>Confirm your email</h3><dl class="kv"><dt>Do</dt><dd>Open the confirmation email on the same phone and tap <strong>Confirm</strong>. If it hasn’t arrived, wait a few minutes before asking for another.</dd><dt>Expect</dt><dd>Flow opens and you’re signed in. If it opens a browser page instead, go back to Flow and sign in with your email and password.</dd></dl></div></li>
-      <li class="step" data-step="9"><span class="num">9</span><div class="body"><h3>Your data moves into your account</h3><dl class="kv"><dt>Do</dt><dd>Look at the avatar and open Settings.</dd><dt>Expect</dt><dd>The avatar shows your initials. The Settings card shows your name and email, and within a few seconds says <strong>All changes synced</strong>.</dd></dl></div></li>
-      <li class="step" data-step="10"><span class="num">10</span><div class="body"><h3>Changes sync on their own</h3><dl class="kv"><dt>Do</dt><dd>Add a task, wait about 5 seconds, then open Settings.</dd><dt>Expect</dt><dd>Settings briefly shows “Syncing…”, then <strong>All changes synced</strong>.</dd></dl></div></li>
-      <li class="step" data-step="11"><span class="num">11</span><div class="body"><h3>Works offline</h3><dl class="kv"><dt>Do</dt><dd>Turn on airplane mode and complete a task. Open Settings. Then turn airplane mode off and wait a few seconds.</dd><dt>Expect</dt><dd>While offline, the task still ticks and Settings shows <strong>1 change waiting</strong>. After reconnecting, it changes to <strong>All changes synced</strong>.</dd></dl></div></li>
-      <li class="step" data-step="12"><span class="num">12</span><div class="body"><h3>Sign out and back in</h3><dl class="kv"><dt>Do</dt><dd>Settings → <strong>Sign Out</strong>. Then Settings → <strong>Sign in to sync</strong> with the same email and password.</dd><dt>Expect</dt><dd>After signing out you stay in the app as a guest and your tasks are cleared from the phone. After signing in again, your tasks come back from the cloud within a few seconds.</dd></dl></div></li>
+      <li class="step" data-step="11"><span class="num">11</span><div class="body"><h3>Continue with Google</h3><dl class="kv"><dt>Do</dt><dd>Settings → <strong>Sign in to sync</strong> → <strong>Continue with Google</strong>, and pick your Gmail. (During testing, only Gmail addresses on the test list can use this.)</dd><dt>Expect</dt><dd>You come back to Flow signed in. Your Google photo shows in the avatar (top right) and in Settings. Anything you created as a guest is kept.</dd></dl></div></li>
+      <li class="step" data-step="12"><span class="num">12</span><div class="body"><h3>Or sign up with email</h3><dl class="kv"><dt>Do</dt><dd>Optional, on a second phone or after signing out: Settings → <strong>Create an account</strong> → <strong>Sign up with email instead</strong>. Try a wrong email first, then a real one.</dd><dt>Expect</dt><dd>Mistakes show as red text under the field. After a valid sign-up, the card itself says <strong>Check your email</strong>; the link in the email signs you in.</dd></dl></div></li>
+      <li class="step" data-step="13"><span class="num">13</span><div class="body"><h3>Changes sync</h3><dl class="kv"><dt>Do</dt><dd>Add a task, wait about 5 seconds, then open Settings. Then turn on airplane mode, complete a task, open Settings, and turn airplane mode off.</dd><dt>Expect</dt><dd>Settings shows <strong>All changes synced</strong>. Offline, the task still ticks and Settings shows <strong>1 change waiting</strong>; after reconnecting, it says All changes synced again.</dd></dl></div></li>
+      <li class="step" data-step="14"><span class="num">14</span><div class="body"><h3>Sign out and back in</h3><dl class="kv"><dt>Do</dt><dd>Settings → <strong>Sign Out</strong>, then sign in again the same way.</dd><dt>Expect</dt><dd>You stay in the app as a guest after signing out. After signing back in, your tasks return within a few seconds.</dd></dl></div></li>
     </ol>
   </section>
 
   <section class="part" aria-labelledby="c-h">
     <div class="part-head">
-      <span class="eyebrow">Part C · About 4 minutes</span>
-      <h2 id="c-h">Settings and extras</h2>
+      <span class="eyebrow">Part C · About 6 minutes</span>
+      <h2 id="c-h">Widget, calendar and settings</h2>
     </div>
     <ol class="steps" data-part="C">
-      <li class="step" data-step="13"><span class="num">13</span><div class="body"><h3>Biometric lock</h3><dl class="kv"><dt>Do</dt><dd>Settings → turn on <strong>Biometric lock</strong> and confirm with your fingerprint, face or PIN. Leave Flow for at least 30 seconds, then reopen it.</dd><dt>Expect</dt><dd>Flow shows “Flow is locked” and asks you to unlock before showing your data.</dd></dl></div></li>
-      <li class="step" data-step="14"><span class="num">14</span><div class="body"><h3>Export your data</h3><dl class="kv"><dt>Do</dt><dd>Settings → <strong>Export my data</strong>.</dd><dt>Expect</dt><dd>The phone’s share sheet opens with your data as text. You can save it or cancel.</dd></dl></div></li>
-      <li class="step" data-step="15"><span class="num">15</span><div class="body"><h3>Change your name</h3><dl class="kv"><dt>Do</dt><dd>Settings → <strong>Profile</strong>, change your name, tap <strong>Save</strong>.</dd><dt>Expect</dt><dd>The avatar initials and the Settings card update to the new name.</dd></dl></div></li>
-      <li class="step" data-step="16"><span class="num">16</span><div class="body"><h3>Reminders and the tour replay</h3><dl class="kv"><dt>Do</dt><dd>Settings → turn on <strong>Focus reminder</strong> and <strong>Daily Spark</strong>, allowing notifications when asked. Then Settings → <strong>Take the tour</strong>.</dd><dt>Expect</dt><dd>Both switches stay on (reminders arrive daily at 09:30 and 08:00). The tour starts again from the welcome step.</dd></dl></div></li>
+      <li class="step" data-step="15"><span class="num">15</span><div class="body"><h3>Dark mode</h3><dl class="kv"><dt>Do</dt><dd>Settings → <strong>Theme</strong> → <strong>Dark</strong>. Look around Today, Projects, Insights and a task. Then set it back to <strong>System</strong>.</dd><dt>Expect</dt><dd>Every screen switches to a warm dark theme straight away, not just Focus. System follows your phone’s own light/dark setting.</dd></dl></div></li>
+      <li class="step" data-step="16"><span class="num">16</span><div class="body"><h3>Home-screen widget</h3><dl class="kv"><dt>Do</dt><dd>Long-press an empty spot on your home screen → <strong>Widgets</strong> → Flow → <strong>Flow · Today</strong>. Tap a task’s circle on the widget, then tap the widget’s <strong>+</strong>.</dd><dt>Expect</dt><dd>The widget shows today’s next three tasks and “x of y done”. Ticking the circle completes the task (it disappears from the widget). The + opens Flow with quick capture ready.</dd></dl></div></li>
+      <li class="step" data-step="17"><span class="num">17</span><div class="body"><h3>Calendar</h3><dl class="kv"><dt>Do</dt><dd>Settings → turn on <strong>Show my calendar</strong> and allow access. Open Today → Timeline. Then open a task that has a day and time and tap <strong>Block this time in my calendar</strong>.</dd><dt>Expect</dt><dd>Your meetings appear on the Timeline, and the capacity line counts them. Tasks that clash with a meeting are marked. A “Focus: …” event appears in your phone’s calendar.</dd></dl></div></li>
+      <li class="step" data-step="18"><span class="num">18</span><div class="body"><h3>Insights</h3><dl class="kv"><dt>Do</dt><dd>Open Insights.</dd><dt>Expect</dt><dd>It starts with <strong>This week’s takeaway</strong>, then Crisis vs deep work, Peak focus hours and Where your focus went. Milestones you’ve reached have a <strong>Share</strong> button.</dd></dl></div></li>
+      <li class="step" data-step="19"><span class="num">19</span><div class="body"><h3>Export your data</h3><dl class="kv"><dt>Do</dt><dd>Settings → <strong>Export my data</strong> → choose <strong>Markdown</strong> (then try CSV).</dd><dt>Expect</dt><dd>A file is shared through the phone’s share sheet (save to Files, Drive, email…). Markdown has checklists by project; CSV opens as a spreadsheet.</dd></dl></div></li>
+      <li class="step" data-step="20"><span class="num">20</span><div class="body"><h3>Lock, reminders and privacy</h3><dl class="kv"><dt>Do</dt><dd>Settings → turn on <strong>Biometric lock</strong>, <strong>Water reminders</strong> and <strong>Morning briefing reminder</strong>. Note the <strong>Share anonymous usage data</strong> switch. Leave Flow for 30 seconds and reopen it.</dd><dt>Expect</dt><dd>Flow asks you to unlock first. Confirmations appear as small messages at the bottom, not pop-ups. The version at the bottom of Settings reads <strong>Flow v0.1.0</strong>.</dd></dl></div></li>
     </ol>
   </section>
 
@@ -204,10 +208,11 @@ textarea { width: 100%; min-height: 64px; border-radius: 12px; border: 1.5px sol
       <h2 id="l-h">Not bugs</h2>
     </div>
     <div class="limits">
-      <p class="limit"><strong>First launch is empty.</strong> A new install has no tasks until you add some or load the demo data.</p>
+      <p class="limit"><strong>Google sign-in is limited to test users.</strong> While the app is in testing with Google, only Gmail addresses on the test list can use it; everyone else can sign up with email.</p>
+      <p class="limit"><strong>The AI plan and brain dump may say “organised on your phone”.</strong> AI is switched on separately; without it Flow still organises things with on-phone rules.</p>
+      <p class="limit"><strong>Briefing and shutdown cards depend on the time of day.</strong> You’ll see one or the other (or neither around midday).</p>
       <p class="limit"><strong>Emails can take a few minutes.</strong> During testing, only a few sign-up emails can be sent per hour.</p>
-      <p class="limit"><strong>Step counts aren’t synced yet.</strong> The Health Garden shows water you log. Automatic step counting is planned.</p>
-      <p class="limit"><strong>Friends leaderboard is coming.</strong> Insights shows your own weekly XP for now.</p>
+      <p class="limit"><strong>No iPhone widget yet.</strong> The home-screen widget is Android-only until the Apple account is ready.</p>
     </div>
   </section>
 
@@ -226,7 +231,7 @@ textarea { width: 100%; min-height: 64px; border-radius: 12px; border: 1.5px sol
 
 <script>
 (function () {
-  const KEY = "flow-test-guide-v1";
+  const KEY = "flow-test-guide-v2";
   let state = {};
   try { state = JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch (e) { state = {}; }
   const save = () => { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} };
